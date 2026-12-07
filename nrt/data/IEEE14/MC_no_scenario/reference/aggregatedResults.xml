@@ -7,15 +7,15 @@
   <loadIncreaseResults loadLevel="50" status="CONVERGENCE"/>
   <loadIncreaseResults loadLevel="75" status="CONVERGENCE"/>
   <loadIncreaseResults loadLevel="88" status="CRITERIA_NON_RESPECTED">
-    <criterionNonRespected id="total load power = 303.419MW &gt; 200MW (criteria id: Risque QdE)" time="98.490112"/>
+    <criterionNonRespected id="total load power = 303.419MW &gt; 200MW (criteria id: Risque QdE)" time="92.800000"/>
   </loadIncreaseResults>
   <loadIncreaseResults loadLevel="82" status="CRITERIA_NON_RESPECTED">
-    <criterionNonRespected id="total load power = 282.937MW &gt; 200MW (criteria id: Risque QdE)" time="94.890112"/>
+    <criterionNonRespected id="total load power = 282.937MW &gt; 200MW (criteria id: Risque QdE)" time="89.200000"/>
   </loadIncreaseResults>
   <loadIncreaseResults loadLevel="79" status="CRITERIA_NON_RESPECTED">
-    <criterionNonRespected id="total load power = 270.973MW &gt; 200MW (criteria id: Risque QdE)" time="93.090112"/>
+    <criterionNonRespected id="total load power = 270.973MW &gt; 200MW (criteria id: Risque QdE)" time="87.400000"/>
   </loadIncreaseResults>
   <loadIncreaseResults loadLevel="77" status="CRITERIA_NON_RESPECTED">
-    <criterionNonRespected id="total load power = 267.716MW &gt; 200MW (criteria id: Risque QdE)" time="91.890112"/>
+    <criterionNonRespected id="total load power = 267.716MW &gt; 200MW (criteria id: Risque QdE)" time="86.200000"/>
   </loadIncreaseResults>
 </aggregatedResults>
