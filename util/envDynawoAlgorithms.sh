@@ -56,6 +56,7 @@ where [option] can be:
     =========== Tests
     nrt ([-p regex] [-n name_filter])     run (filtered) non-regression tests and open the result in chosen browser
     nrt-clean                     clean non-regression tests
+    nrt-viewer ([args])           browse non-regression tests results (failing cases, diffs) in the NRT viewer of Dynawo
     version-validation            clean all built items, then build them all
     SA-gdb ([args])               launch a systematic analysis with gdb
     MC-gdb ([args])               launch a margin calculation with gdb
@@ -1002,6 +1003,9 @@ nrt() {
     verify_browser
     $DYNAWO_BROWSER "$DYNAWO_ALGORITHMS_NRT_DIR/output/$DYNAWO_BRANCH_NAME/report.html" &
   fi
+  if [ -f "$DYNAWO_ALGORITHMS_NRT_DIR/output/$DYNAWO_BRANCH_NAME/results.json" ]; then
+    echo "Browse the results (failing cases, diffs) with: $(basename $0) nrt-viewer"
+  fi
 
   if [ ${FAILED_CASES_NUM} -ne 0 ]; then
     error_exit "${FAILED_CASES_NUM} non regression tests failed"
@@ -1013,6 +1017,17 @@ nrt() {
 
 nrt_clean() {
   $DYNAWO_PYTHON_COMMAND "$DYNAWO_ALGORITHMS_HOME/util/nrtClean.py"
+}
+
+# NRT viewer deployed with Dynawo, on $DYNAWO_NRT_DIR/output/$DYNAWO_BRANCH_NAME/results.json by default.
+# DYNAWO_ENV_DYNAWO is removed from its environment: running a case again from the viewer uses the Dynawo jobs command,
+# not the dynawo-algorithms ones, so it is disabled (the references can still be updated)
+nrt_viewer() {
+  if [ "$DYNAWO_RESULTS_SHOW" = true ] && [ -x "$(command -v $DYNAWO_BROWSER)" ]; then
+    env -u DYNAWO_ENV_DYNAWO $DYNAWO_PYTHON_COMMAND "$DYNAWO_HOME/sbin/nrt/viewer/nrtViewer.py" --browser "$DYNAWO_BROWSER" "$@"
+  else
+    env -u DYNAWO_ENV_DYNAWO $DYNAWO_PYTHON_COMMAND "$DYNAWO_HOME/sbin/nrt/viewer/nrtViewer.py" "$@"
+  fi
 }
 
 launch_CS() {
@@ -1261,6 +1276,10 @@ case $MODE in
   
   nrt-clean)
     nrt_clean || error_exit "Error during Dynawo's non-regression tests clean"
+    ;;
+
+  nrt-viewer)
+    nrt_viewer "${ARGS[@]}" || error_exit "Error during the NRT viewer execution"
     ;;
 
   display-environment)
