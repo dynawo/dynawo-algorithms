@@ -1,50 +1,39 @@
 <?xml version="1.0" encoding="ISO-8859-1" standalone="no"?>
 <timeline xmlns="http://www.rte-france.com/dynawo">
-  <event time="0.000000" modelName="GEN____3_SM" message="PMIN : activation"/>
-  <event time="0.000000" modelName="GEN____6_SM" message="PMIN : activation"/>
-  <event time="0.000000" modelName="GEN____8_SM" message="PMIN : activation"/>
-  <event time="0.000000" modelName="GEN____3_SM" message="PMIN : activation"/>
-  <event time="0.000000" modelName="GEN____6_SM" message="PMIN : activation"/>
-  <event time="0.000000" modelName="GEN____8_SM" message="PMIN : activation"/>
-  <event time="0.005162" modelName="GEN____6_SM" message="PMIN : deactivation"/>
-  <event time="0.331287" modelName="GEN____8_SM" message="PMIN : deactivation"/>
-  <event time="0.634191" modelName="GEN____6_SM" message="PMIN : activation"/>
-  <event time="0.825902" modelName="GEN____3_SM" message="PMIN : deactivation"/>
-  <event time="0.970988" modelName="GEN____8_SM" message="PMIN : activation"/>
-  <event time="1.016730" modelName="GEN____6_SM" message="PMIN : deactivation"/>
-  <event time="1.448561" modelName="GEN____8_SM" message="PMIN : deactivation"/>
-  <event time="1.930863" modelName="GEN____3_SM" message="PMIN : activation"/>
-  <event time="2.444490" modelName="GEN____3_SM" message="PMIN : deactivation"/>
+  <event time="0.027039" modelName="GEN____3_SM" message="PMIN : activation"/>
+  <event time="1.075239" modelName="GEN____3_SM" message="PMIN : deactivation"/>
+  <event time="3.000702" modelName="GEN____3_SM" message="PMIN : activation"/>
+  <event time="4.466476" modelName="GEN____3_SM" message="PMIN : deactivation"/>
   <event time="9.999998" modelName="_BUS____1-BUS____5-1_AC" message="LINE : opening on side 2"/>
-  <event time="10.446108" modelName="GEN____6_SM" message="PMIN : activation"/>
-  <event time="10.565351" modelName="GEN____8_SM" message="PMIN : activation"/>
-  <event time="10.886402" modelName="GEN____6_SM" message="PMIN : deactivation"/>
-  <event time="10.932779" modelName="GEN____3_SM" message="PMIN : activation"/>
-  <event time="11.065544" modelName="GEN____8_SM" message="PMIN : deactivation"/>
-  <event time="11.497275" modelName="GEN____3_SM" message="PMIN : deactivation"/>
-  <event time="11.632821" modelName="GEN____8_SM" message="PMIN : activation"/>
-  <event time="12.078692" modelName="GEN____8_SM" message="PMIN : deactivation"/>
-  <event time="12.738568" modelName="GEN____8_SM" message="PMIN : activation"/>
-  <event time="12.925633" modelName="GEN____6_SM" message="PMIN : activation"/>
-  <event time="13.046730" modelName="GEN____8_SM" message="PMIN : deactivation"/>
-  <event time="13.075926" modelName="GEN____6_SM" message="PMIN : deactivation"/>
+  <event time="10.447991" modelName="GEN____6_SM" message="PMIN : activation"/>
+  <event time="10.565237" modelName="GEN____8_SM" message="PMIN : activation"/>
+  <event time="10.880629" modelName="GEN____6_SM" message="PMIN : deactivation"/>
+  <event time="10.931698" modelName="GEN____3_SM" message="PMIN : activation"/>
+  <event time="11.063240" modelName="GEN____8_SM" message="PMIN : deactivation"/>
+  <event time="11.496976" modelName="GEN____3_SM" message="PMIN : deactivation"/>
+  <event time="11.631981" modelName="GEN____8_SM" message="PMIN : activation"/>
+  <event time="12.075953" modelName="GEN____8_SM" message="PMIN : deactivation"/>
+  <event time="12.739821" modelName="GEN____8_SM" message="PMIN : activation"/>
+  <event time="12.961911" modelName="GEN____6_SM" message="PMIN : activation"/>
+  <event time="13.037408" modelName="GEN____6_SM" message="PMIN : deactivation"/>
+  <event time="13.042299" modelName="GEN____8_SM" message="PMIN : deactivation"/>
   <event time="100.000000" modelName="Simulation" message="power of load _LOAD___3_EC was added into the total power sum (criteria id: Risque protection, power=94.0759, V=69.6288)"/>
-  <event time="100.000000" modelName="Simulation" message="power of load _LOAD___4_EC was added into the total power sum (criteria id: Risque protection, power=47.024, V=69.4573)"/>
-  <event time="100.000000" modelName="Simulation" message="power of load _LOAD___9_EC was added into the total power sum (criteria id: Risque protection, power=29.2872, V=14.5017)"/>
+  <event time="100.000000" modelName="Simulation" message="power of load _LOAD___4_EC was added into the total power sum (criteria id: Risque protection, power=47.0242, V=69.4574)"/>
+  <event time="100.000000" modelName="Simulation" message="power of load _LOAD___9_EC was added into the total power sum (criteria id: Risque protection, power=29.2873, V=14.5018)"/>
   <event time="100.000000" modelName="Simulation" message="power of load _LOAD___2_EC was added into the total power sum (criteria id: Risque protection, power=21.5929, V=71.8726)"/>
-  <event time="100.000000" modelName="Simulation" message="power of load _LOAD__14_EC was added into the total power sum (criteria id: Risque protection, power=14.7883, V=14.2345)"/>
+  <event time="100.000000" modelName="Simulation" message="power of load _LOAD__14_EC was added into the total power sum (criteria id: Risque protection, power=14.7883, V=14.2346)"/>
   <event time="100.000000" modelName="Simulation" message="power of load _LOAD__13_EC was added into the total power sum (criteria id: Risque protection, power=13.443, V=14.4544)"/>
   <event time="100.000000" modelName="Simulation" message="power of load _LOAD___6_EC was added into the total power sum (criteria id: Risque protection, power=11.1521, V=14.7278)"/>
-  <event time="100.000000" modelName="Simulation" message="power of load _LOAD__10_EC was added into the total power sum (criteria id: Risque protection, power=8.94144, V=14.4406)"/>
-  <event time="100.000000" modelName="Simulation" message="power of load _LOAD___5_EC was added into the total power sum (criteria id: Risque protection, power=7.42927, V=69.2889)"/>
-  <event time="100.000000" modelName="Simulation" message="power of load _LOAD__12_EC was added into the total power sum (criteria id: Risque protection, power=6.07439, V=14.5208)"/>
+  <event time="100.000000" modelName="Simulation" message="power of load _LOAD__10_EC was added into the total power sum (criteria id: Risque protection, power=8.94145, V=14.4406)"/>
+  <event time="100.000000" modelName="Simulation" message="power of load _LOAD___5_EC was added into the total power sum (criteria id: Risque protection, power=7.4293, V=69.289)"/>
+  <event time="100.000000" modelName="Simulation" message="power of load _LOAD__12_EC was added into the total power sum (criteria id: Risque protection, power=6.0744, V=14.5208)"/>
   <event time="100.000000" modelName="Simulation" message="power of load _LOAD__11_EC was added into the total power sum (criteria id: Risque protection, power=3.48219, V=14.5358)"/>
   <event time="100.000000" modelName="Simulation" message="total load power = 257.291MW &gt; 4MW (criteria id: Risque protection)"/>
-  <event time="100.000000" modelName="Simulation" message="power of generator _GEN____1_SM was added into the total power sum (criteria id: Risque protection, power=-233.786, V=73.3032)"/>
-  <event time="100.000000" modelName="Simulation" message="power of generator _GEN____2_SM was added into the total power sum (criteria id: Risque protection, power=-41.2871, V=71.8726)"/>
-  <event time="100.000000" modelName="Simulation" message="power of generator _GEN____3_SM was added into the total power sum (criteria id: Risque protection, power=-1.9029, V=69.6288)"/>
-  <event time="100.000000" modelName="Simulation" message="power of generator _GEN____8_SM was added into the total power sum (criteria id: Risque protection, power=-0.287019, V=15.0184)"/>
-  <event time="100.000000" modelName="Simulation" message="power of generator _GEN____6_SM was added into the total power sum (criteria id: Risque protection, power=-0.0779287, V=14.7278)"/>
-  <event time="100.000000" modelName="Simulation" message="total load power = -277.341MW &lt; -4MW (criteria id: Risque protection)"/>
+  <event time="100.000000" modelName="Simulation" message="power of generator _GEN____1_SM was added into the total power sum (criteria id: Risque protection, power=-233.782, V=73.3032)"/>
+  <event time="100.000000" modelName="Simulation" message="power of generator _GEN____2_SM was added into the total power sum (criteria id: Risque protection, power=-41.2837, V=71.8726)"/>
+  <event time="100.000000" modelName="Simulation" message="power of generator _GEN____3_SM was added into the total power sum (criteria id: Risque protection, power=-1.89914, V=69.6288)"/>
+  <event time="100.000000" modelName="Simulation" message="power of generator _GEN____8_SM was added into the total power sum (criteria id: Risque protection, power=-0.290442, V=15.0184)"/>
+  <event time="100.000000" modelName="Simulation" message="power of generator _GEN____6_SM was added into the total power sum (criteria id: Risque protection, power=-0.0847577, V=14.7278)"/>
+  <event time="100.000000" modelName="Simulation" message="total load power = -277.34MW &lt; -4MW (criteria id: Risque protection)"/>
   <event time="100.000000" modelName="Simulation" message="Simulation stopped : one criteria is not respected"/>
 </timeline>

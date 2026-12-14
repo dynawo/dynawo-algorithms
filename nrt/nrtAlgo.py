@@ -31,6 +31,21 @@ nrtDiff_dir = os.environ["DYNAWO_NRT_DIFF_DIR"]
 sys.path.append(nrtDiff_dir)
 import nrtDiff
 
+##
+# Output directory of a test case compared with its reference, exported as a job for the NRT viewer
+# (same attributes as the jobs of the Dynawo NRT, without curves: the references are aggregated results and logs)
+class OutputDirAlgo:
+    def __init__(self, job_id, jobs_file, output_dir):
+        self.job_ = job_id
+        self.name_ = output_dir
+        self.description_ = ""
+        self.solver_ = ""
+        self.output_dir_ = os.path.join(os.path.dirname(jobs_file), output_dir)
+        self.timeline_ = None
+        self.constraints_ = None
+        self.curves_ = None
+        self.appenders_ = []
+
 class TestCaseAlgo:
     def __init__(self, case, case_name, case_description, job_type, jobs_file, variation, estimated_computation_time, zip_inputs, return_code_type, expected_return_codes, zip_output = False):
         self.case_ = case
@@ -49,6 +64,7 @@ class TestCaseAlgo:
         self.process_return_codes_ = expected_return_codes
         self.diff_ = None
         self.diff_messages_ = None
+        self.diff_files_ = [] # files compared with the references (NRT viewer)
         self.zip_inputs = zip_inputs
         self.variation = variation
         self.zip_output_ = zip_output
@@ -303,12 +319,23 @@ def main():
             if (not case.ok_):
                 case.diff_ = nrtDiff.UNABLE_TO_CHECK
             else:
-                (status, messages) = nrtDiff.DirectoryDiffReferenceDataJob (case.jobs_file_)
+                (status, messages, compared_files) = nrtDiff.DirectoryDiffReferenceDataJobDetailed (case.jobs_file_)
                 case.diff_ = status
                 case.diff_messages_ = messages
+                case.diff_files_ = compared_files
 
         # Export results as html
         NRT.exportHTML(nrt.html_output)
+
+        # Export results as json (used by the NRT viewer of Dynawo): the output directories compared with the references
+        # are given as jobs, after exportHTML that does not expect them
+        try:
+            for case in NRT.test_cases_:
+                case.jobs_ = [OutputDirAlgo("job_" + str(index), case.jobs_file_, output_dir) \
+                    for index, output_dir in enumerate(nrtDiff.findOutputDirFromJob(case.jobs_file_))]
+            NRT.exportJSON(nrt.json_output)
+        except Exception as exc:
+            print("Failed to export NRT results as json: " + str(exc))
         if( NRT.number_of_nok_cases_ > 0):
             logFile = open(NRT_RESULT_FILE, "w")
             logFile.write("NRT NOK\n")

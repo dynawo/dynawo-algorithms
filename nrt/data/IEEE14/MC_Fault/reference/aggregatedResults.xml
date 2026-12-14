@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="ISO-8859-1" standalone="no"?>
 <aggregatedResults xmlns="http://www.rte-france.com/dynawo">
   <loadIncreaseResults loadLevel="100" status="CRITERIA_NON_RESPECTED">
-    <criterionNonRespected id="total load power = 295.381MW &gt; 100MW (criteria id: Risque protection)" time="70.000000"/>
+    <criterionNonRespected id="total load power = 295.965MW &gt; 100MW (criteria id: Risque protection)" time="70.000032"/>
   </loadIncreaseResults>
   <loadIncreaseResults loadLevel="50" status="CONVERGENCE">
     <scenarioResults id="DisconnectLine" status="CONVERGENCE"/>
     <scenarioResults id="DisconnectGroup" status="CONVERGENCE"/>
     <scenarioResults id="Fault" status="CRITERIA_NON_RESPECTED">
-      <criterionNonRespected id="total load power = 618.043MW &gt; 100MW (criteria id: Risque protection)" time="110.010142"/>
+      <criterionNonRespected id="total load power = 616.418MW &gt; 100MW (criteria id: Risque protection)" time="110.013034"/>
     </scenarioResults>
   </loadIncreaseResults>
   <loadIncreaseResults loadLevel="50" status="CONVERGENCE">
     <scenarioResults id="DisconnectLine" status="CONVERGENCE"/>
     <scenarioResults id="DisconnectGroup" status="CONVERGENCE"/>
     <scenarioResults id="Fault" status="CRITERIA_NON_RESPECTED">
-      <criterionNonRespected id="total load power = 618.043MW &gt; 100MW (criteria id: Risque protection)" time="110.010142"/>
+      <criterionNonRespected id="total load power = 616.418MW &gt; 100MW (criteria id: Risque protection)" time="110.013034"/>
     </scenarioResults>
   </loadIncreaseResults>
   <loadIncreaseResults loadLevel="25" status="CONVERGENCE">
     <scenarioResults id="DisconnectLine" status="CONVERGENCE"/>
     <scenarioResults id="DisconnectGroup" status="CONVERGENCE"/>
     <scenarioResults id="Fault" status="CRITERIA_NON_RESPECTED">
-      <criterionNonRespected id="total load power = 380.673MW &gt; 100MW (criteria id: Risque protection)" time="110.009971"/>
+      <criterionNonRespected id="total load power = 381.05MW &gt; 100MW (criteria id: Risque protection)" time="110.008908"/>
     </scenarioResults>
   </loadIncreaseResults>
   <loadIncreaseResults loadLevel="13" status="CONVERGENCE">
@@ -35,21 +35,21 @@
     <scenarioResults id="DisconnectLine" status="CONVERGENCE"/>
     <scenarioResults id="DisconnectGroup" status="CONVERGENCE"/>
     <scenarioResults id="Fault" status="CRITERIA_NON_RESPECTED">
-      <criterionNonRespected id="total load power = 209.651MW &gt; 100MW (criteria id: Risque protection)" time="110.006679"/>
+      <criterionNonRespected id="total load power = 203.635MW &gt; 100MW (criteria id: Risque protection)" time="110.047757"/>
     </scenarioResults>
   </loadIncreaseResults>
   <loadIncreaseResults loadLevel="4" status="CONVERGENCE">
     <scenarioResults id="DisconnectLine" status="CONVERGENCE"/>
     <scenarioResults id="DisconnectGroup" status="CONVERGENCE"/>
     <scenarioResults id="Fault" status="CRITERIA_NON_RESPECTED">
-      <criterionNonRespected id="total load power = 181.108MW &gt; 100MW (criteria id: Risque protection)" time="110.005803"/>
+      <criterionNonRespected id="total load power = 181.01MW &gt; 100MW (criteria id: Risque protection)" time="110.006348"/>
     </scenarioResults>
   </loadIncreaseResults>
   <loadIncreaseResults loadLevel="0" status="CONVERGENCE">
     <scenarioResults id="DisconnectLine" status="CONVERGENCE"/>
     <scenarioResults id="DisconnectGroup" status="CONVERGENCE"/>
     <scenarioResults id="Fault" status="CRITERIA_NON_RESPECTED">
-      <criterionNonRespected id="total load power = 142.713MW &gt; 100MW (criteria id: Risque protection)" time="110.006273"/>
+      <criterionNonRespected id="total load power = 138.291MW &gt; 100MW (criteria id: Risque protection)" time="110.053481"/>
     </scenarioResults>
   </loadIncreaseResults>
 </aggregatedResults>
